@@ -13,17 +13,16 @@ Our dataset contains 2,878 alumni records. Out of these, 172 alumni made major g
 ## Goal
 The goal is to identify potential major-gift prospects for human review.
 
-01_eda.ipynb: Explores the alumni dataset, checks missing values, and identifies patterns.
+## Project Files
 
-02_preprocessing.ipynb: Cleans the data, prepares features, and checks for data leakage.
+- **01_eda.ipynb:** Explores the alumni dataset, checks missing values, and identifies patterns.
+- **02_preprocessing.ipynb:** Cleans the data, prepares features, and checks for data leakage.
+- **03_modeling.ipynb:** Trains and compares four models, performs cross-validation, analyzes errors, and evaluates the final SVM.
+- **models/svm_final.pkl:** Our saved and tested SVM model.
+- **data/:** Contains the original and working alumni datasets.
 
-03_modeling.ipynb: Trains and compares four models, performs cross-validation, analyzes errors, and evaluates the final SVM.
+## Results
 
-models/svm_final.pkl: Our saved and tested SVM model.
-
-data/: Contains the original and working alumni datasets.
-
-Results
 
 We compared Logistic Regression, SVM, Random Forest, and Gradient Boosting.
 
